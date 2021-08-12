@@ -21,7 +21,7 @@
 `?queue`<br>
 * This command will show current songs queue in the guild where the command is used.
 * Usage - **?queue [page In number]** page Field is optional here.
-* Aliases - np
+* Aliases - q
 
 `?nowplaying` <br>
 * This command will show current song playing in the Guild

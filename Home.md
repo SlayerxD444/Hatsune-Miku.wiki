@@ -1,1 +1,1 @@
-__Welcome to the Hatsune Miku wiki!__
+![](https://wallpapercave.com/wp/wp4077811.png)__Welcome to the Hatsune Miku wiki!__

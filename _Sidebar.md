@@ -1,4 +1,4 @@
-### [**Hatsune Miku Wiki!**](https://github.com/SlayerxD444/Hatsune-Miku/wiki)
+### [**Hatsune Miku Wiki!**](https://github.com/SlayerxD444/Hatsune-Miku/wiki/Hatsune-Miku)
 ### [**ℹ️About Hatsune Miku**](https://github.com/SlayerxD444/Hatsune-Miku/wiki/%E2%84%B9%EF%B8%8FAbout-Hatsune-Miku)
 ### [**⚙️Getting Started**](https://github.com/SlayerxD444/Hatsune-Miku/wiki/%E2%9A%99%EF%B8%8FGetting-Started)
 ### [**🛠️Setup**](https://github.com/SlayerxD444/Hatsune-Miku/wiki/%F0%9F%9B%A0%EF%B8%8FSetup)

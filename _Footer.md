@@ -1,0 +1,2 @@
+[![Discord Server](https://img.shields.io/discord/864113097476014110?label=Support%20&logo=discord&style=plastic)](https://discord.gg/A7ARJgK9zH)
+[![Aoi.js Version](https://img.shields.io/npm/v/aoi.js.svg?maxAge=3600)](https://www.npmjs.com/package/aoi.js)

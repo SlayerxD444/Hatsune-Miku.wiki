@@ -1,0 +1,39 @@
+`?join` <br>
+* Bot will Join users voice channel.
+* Permissions required - **connect** In that voice channel.
+* User permission required - **Move Members** In that Guild.
+
+`?disconnect` <br>
+* Bot will leave the voice channel where the bot is in.
+* User permission required - **Move Members** in that Guild.
+* Aliases - dc, leave, stop
+
+`?play` <br>
+* This command will play a song for you in a valid Voice channel.
+* Usage - **?play {song name or youtubeID}** song Field is required here.
+* Aliases - p
+
+`?skip` <br>
+* This command will skip the Current song to next song and if any arg is provided it'll skip player to that position.
+* Usage - **?skip [song position in Number]** song position Field is optional here.
+* Aliases - s
+
+`?queue`<br>
+* This command will show current songs queue in the guild where the command is used.
+* Usage - **?queue [page In number]** page Field is optional here.
+* Aliases - np
+
+`?nowplaying` <br>
+* This command will show current song playing in the Guild
+* Aliases - np
+
+`?clearqueue` <br>
+* This command will clear the current queue of songs in the Guild.
+* Aliases - cq
+
+`?stay` <br>
+* This Command will set bot to stay 24/7 in voice channel.
+* Aliases - 247, stay
+
+
+

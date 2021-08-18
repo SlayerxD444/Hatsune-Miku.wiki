@@ -1,3 +1,5 @@
+## Commands
+
 ``?setprefix`` <br>
 This command is used to set Prefix of the bot in your current Guild.
 

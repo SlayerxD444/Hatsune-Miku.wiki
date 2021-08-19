@@ -1,5 +1,5 @@
 ### Adding To your Server
-You can add Hatsune Miku by [clicking Here](https://dsc.gg/hatsumemiku). <br>
+You can add Hatsune Miku by [clicking Here](https://discord.com/oauth2/authorize?client_id=847501592080941066&scope=bot&permissions=5871889623). <br>
 Make sure you have Manage Server or Admin Permission in that Server to add the bot.
 
 ### Permissions

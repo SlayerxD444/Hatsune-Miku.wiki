@@ -11,6 +11,7 @@
 * Provide Hatsune Miku's invite link. <br>
 If you are having trouble inviting Hatsune Miku, make sure you are correctly logged in at https://discordapp.com/login
 * Aliases - inv
+
 ``?prefix`` <br>
 * It basically Shows the Current prefix for the Guild.
 

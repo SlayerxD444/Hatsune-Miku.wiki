@@ -13,6 +13,12 @@
 * Usage - **?play {song name or youtubeID}** song Field is required here.
 * Aliases - p
 
+`?pause` <br>
+* This command will Pause the Music player.
+
+`?resume` <br>
+* This command will resume the player If it paused before.
+
 `?skip` <br>
 * This command will skip the Current song to next song and if any arg is provided it'll skip player to that position.
 * Usage - **?skip [song position in Number]** song position Field is optional here.

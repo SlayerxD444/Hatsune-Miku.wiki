@@ -1,13 +1,15 @@
 `?akinator` <br>
-* THis is a Simple akinator command.
+* This is a Simple akinator command.
+* Aliases - aki
 
 `?snipe` <br>
 * This command will show last deleted message in that channel where this command is used. <br>
 * Make sure you have **Manage Messages** Permission.
 
-`?av` <br>
+`?avatar` <br>
 * This Command will return Mentioned users Avatar 
-* Usage - **?av [user ID/Nametag/Mention]** if not provided any arguments it will return command users Avatar.
+* Usage - **?avatar [user ID/Nametag/Mention]** if not provided any arguments it will return command users Avatar.
+* Aliases - avatar
 
 `?meme` <br>
 * This will post a meme on that channel where the command is used.
@@ -18,17 +20,19 @@
 `?rip` <br>
 * This will post rip image of the user mentioned.
 * Usage - **?rip {user ID/NameTag/Mention}** user Field is required here.
-
+* Aliases - restinpeace, died
 `?cry` <br>
 * This will post a crying gif on that channel where the command is used.
 
 `?kiss` <br>
 * This will post a kiss gif on that channel where the command is used.
 * Usage - **?kiss {user ID/NameTag/Mention}** user Field is required here.
+* Aliases - smooch
 
 `?hug` <br>
 * This will post a hug gif on that channel where the command is used.
 * Usage - **?hug {user ID/NameTag/Mention}** user Field is required here.
+* Aliases - squeeze
 
 `?pat` <br>
 * This will post a pat gif on that channel where the command is used.

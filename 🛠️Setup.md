@@ -12,7 +12,7 @@ If you are having trouble inviting Hatsune Miku, make sure you are correctly log
 ``?prefix`` <br>
 It basically Shows the Current prefix for the Guild.
 
-``uptime`` <br> 
+``?uptime`` <br> 
 It shows the bot's Uptime 
 
 ``?ping`` <br>

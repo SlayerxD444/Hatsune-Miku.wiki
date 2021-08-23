@@ -21,6 +21,7 @@
 * This will post rip image of the user mentioned.
 * Usage - **?rip {user ID/NameTag/Mention}** user Field is required here.
 * Aliases - restinpeace, died
+
 `?cry` <br>
 * This will post a crying gif on that channel where the command is used.
 
@@ -40,10 +41,6 @@
 
 `?dance` <br>
 * This will post a dance gif on that channel where the command is used.
-
-`?spank` <br>
-* This will post a spank gif on that channel where the command is used.
-* Usage - **?spank {user ID/NameTag/Mention}** user Field is required here.
 
 `?cuddle` <br>
 * This will post a cuddle gif on that channel where the command is used.

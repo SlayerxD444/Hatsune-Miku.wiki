@@ -10,7 +10,7 @@
 
 `?play` <br>
 * This command will play a song for you in a valid Voice channel.
-* Usage - **?play {song name or youtubeID}** song Field is required here.
+* Usage - **?play {song name or YouTube Link}** song Field is required here.
 * Aliases - p
 
 `?pause` <br>

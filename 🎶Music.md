@@ -28,6 +28,7 @@
 * This command will loop the queue or song.
 * Usage - **?loop song** it'll loop the song, Use again this command to disable loop song.
 * Usage - **?loop queue** it'll loop the queue, Use again this commands to disable loop queue.
+* Aliases - lp
 
 `?queue`<br>
 * This command will show current songs queue in the guild where the command is used.

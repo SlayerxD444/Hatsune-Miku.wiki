@@ -25,11 +25,6 @@
 `?cry` <br>
 * This will post a crying gif on that channel where the command is used.
 
-`?kiss` <br>
-* This will post a kiss gif on that channel where the command is used.
-* Usage - **?kiss {user ID/NameTag/Mention}** user Field is required here.
-* Aliases - smooch
-
 `?hug` <br>
 * This will post a hug gif on that channel where the command is used.
 * Usage - **?hug {user ID/NameTag/Mention}** user Field is required here.
@@ -41,10 +36,6 @@
 
 `?dance` <br>
 * This will post a dance gif on that channel where the command is used.
-
-`?cuddle` <br>
-* This will post a cuddle gif on that channel where the command is used.
-* Usage - **?cuddle {user ID/Nameatag/Mention}** user Field is required here.
 
 `?punch` <br>
 * This will post a punch gif on that channel where the command is used.

@@ -55,3 +55,6 @@
 * This will post a punch gif on that channel where the command is used.
 * Usage - **?cuddle {user ID/NameTag/Mention}** user Field is required here.
 
+`?gif` <br> 
+* This will post a related gif to your provided search query.
+

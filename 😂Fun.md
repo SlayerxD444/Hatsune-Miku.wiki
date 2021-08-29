@@ -13,12 +13,15 @@
 
 `?simp` <br>
 * It will add a simp stamp to Mentioned users avatar.
+* Usage - **?simp {user ID/Name/Mention}**
 
 `?opinion` <br>
 * It will create a funny opinion image with your provided text.
+* Usage - **?opinion {opinion here}**
 
 `?gun` <br> 
 *It will add a Gun overlay into users avatar who is mentioned if no args given it'll add overlay to your avatar.
+* Usage - **?gun (user ID/Name/Mention)**
 
 `?truthordare` <br>
 * Simple truth or dare game
@@ -57,4 +60,5 @@
 
 `?gif` <br> 
 * This will post a related gif to your provided search query.
+* Usage - **?gif {Search query}**
 

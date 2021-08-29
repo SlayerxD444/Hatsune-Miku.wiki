@@ -11,6 +11,20 @@
 * Usage - **?avatar [user ID/Nametag/Mention]** if not provided any arguments it will return command users Avatar.
 * Aliases - avatar
 
+`?simp` <br>
+* It will add a simp stamp to Mentioned users avatar.
+
+`?opinion` <br>
+* It will create a funny opinion image with your provided text.
+
+`?gun` <br> 
+*It will add a Gun overlay into users avatar who is mentioned if no args given it'll add overlay to your avatar.
+
+`?truthordare` <br>
+* Simple truth or dare game
+* Aliases - tod
+
+
 `?meme` <br>
 * This will post a meme on that channel where the command is used.
 

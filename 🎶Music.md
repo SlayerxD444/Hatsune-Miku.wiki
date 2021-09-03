@@ -33,6 +33,7 @@
 `?remove` <br>
 * This command will remove a song from the queue which position is provided.
 * Aliases - r
+* Usage - **?remove <song pos>** song position field is required here.
 
 `?queue`<br>
 * This command will show current songs queue in the guild where the command is used.
@@ -46,6 +47,9 @@
 `?clearqueue` <br>
 * This command will clear the current queue of songs in the Guild.
 * Aliases - cq
+
+`?autoplay` <br>
+* This command will play songs automatically for you after you choosing songs type.
 
 `?247` <br>
 * This Command will set bot to stay 24/7 in voice channel.

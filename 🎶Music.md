@@ -30,6 +30,10 @@
 * Usage - **?loop queue** it'll loop the queue, Use again this commands to disable loop queue.
 * Aliases - lp
 
+`?remove` <br>
+* This command will remove a song from the queue which position is provided.
+* Aliases - r
+
 `?queue`<br>
 * This command will show current songs queue in the guild where the command is used.
 * Usage - **?queue [page In number]** page Field is optional here.

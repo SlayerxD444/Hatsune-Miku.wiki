@@ -10,4 +10,4 @@
 
 ### [**🎶Music**](https://github.com/SlayerxD444/Hatsune-Miku/wiki/%F0%9F%8E%B6Music)
 
-### [**🔧Utility**]
+### [**🔧Utility**](https://github.com/SlayerxD444/Hatsune-Miku/wiki/%F0%9F%94%A7-Utility)

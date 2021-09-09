@@ -1,21 +1,21 @@
 `?kick` <br>
 * kicks a user from the server.
-* Usage - **Kick <user> (reason).**
+* Usage - **Kick [user] (reason).**
 * Permissions Required - User [Kick], Bot [Kick].
 
 `?ban` <br>
 * Bans a user from the server.
-* Usage - **ban <user> (reason).**
+* Usage - **ban [user] (reason).**
 * Permissions Required - User [Ban], Bot [Ban].
 
 `?unban` <br>
 * Unbans a user from the server.
-* Usage - **unban <user> (reason).**
+* Usage - **unban [user] (reason).**
 * Permissions Required - User [Ban], Bot [Ban].
 
 `?setnick` <br>
 * Sets a nickname for the given user.
-* Usage - **setnick <user> <nick>.**
+* Usage - **setnick [user] <nick>.**
 * Aliases - nick, changenick.
 * Permissions Required - User [Manage Nick names], Bot [ban].
 
@@ -33,7 +33,7 @@
 
 `?roleinfo` <br>
 * Shows Information about a Role.
-* Usage - **roleinfo <role>.**
+* Usage - **roleinfo [role].**
 * Aliases - role-info, ri.
 
 `?channelinfo` <br>
@@ -52,7 +52,7 @@
 
 `?avatar` <br>
 * This Command will return Mentioned users Avatar 
-* Usage - **avatar (user ID/Nametag/Mention)** if not provided any arguments it will return command users Avatar.
+* Usage - **avatar (user)** if not provided any arguments it will return command users Avatar.
 * Aliases - avatar
 
 

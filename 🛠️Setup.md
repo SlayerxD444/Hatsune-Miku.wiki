@@ -1,7 +1,8 @@
 
 ``?setprefix`` <br>
 * This command is used to set Prefix of the bot in your current Guild.
-* Aliases - Prefixset,addprefix
+* Aliases - Prefixset, addprefix
+* Permissions Required - user [Admin, Manage Server]
 
 ``?botinfo`` <br>
 * It basically shows information about the Bot.

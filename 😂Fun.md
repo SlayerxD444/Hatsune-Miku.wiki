@@ -2,15 +2,6 @@
 * This is a Simple akinator command.
 * Aliases - aki
 
-`?snipe` <br>
-* This command will show last deleted message in that channel where this command is used. <br>
-* Make sure you have **Manage Messages** Permission.
-
-`?avatar` <br>
-* This Command will return Mentioned users Avatar 
-* Usage - **?avatar [user ID/Nametag/Mention]** if not provided any arguments it will return command users Avatar.
-* Aliases - avatar
-
 `?simp` <br>
 * It will add a simp stamp to Mentioned users avatar.
 * Usage - **?simp {user ID/Name/Mention}**
@@ -46,10 +37,6 @@
 * This will post a hug gif on that channel where the command is used.
 * Usage - **?hug {user ID/NameTag/Mention}** user Field is required here.
 * Aliases - squeeze
-
-`?pat` <br>
-* This will post a pat gif on that channel where the command is used.
-* Usage - **?pat {user ID/NameTag/Mention}** user Field is required here.
 
 `?dance` <br>
 * This will post a dance gif on that channel where the command is used.

@@ -1,1 +1,1 @@
-Welcome to the Hatsune-Miku wiki!
+# Welcome to the Hatsune-Miku wiki!

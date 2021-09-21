@@ -45,3 +45,10 @@
 * This will post a punch gif on that channel where the command is used.
 * Usage - **?cuddle {user ID/NameTag/Mention}** user Field is required here.
 
+`?8ball` <br>
+* Ask a yes or no question it'll answer with 100% honesty.
+
+`?emojify` <br>
+* It'll Emojify your provided text.
+
+

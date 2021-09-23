@@ -1,4 +1,5 @@
-## __Welcome to the Hatsune Miku wiki!__ <br>
+## __Welcome to the Hatsune Miku wiki!__ 
+</p>
     <a href="https://dsc.gg/hatsunemiku"><img src="https://media.discordapp.net/attachments/869258357926678618/889426021911244860/Adobe_Post_20210920_1351230.6291456054668433.png" alt="Hatsune Miku" /></a>
   </p>
 <br />

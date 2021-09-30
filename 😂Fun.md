@@ -51,4 +51,43 @@
 `?emojify` <br>
 * It'll Emojify your provided text.
 
+`?ship` <br>
+* ships a user and shows compatibility and creates a beautiful image.
+* Usage - **?ship {user}*
+
+`?hug` <br>
+* Posts a hug gif in used channel.
+* Usage - **?hug {user}
+* Aliases - squeeze
+
+`?handhold` <br>
+* Posts a handholding gif in used channel.
+* Usage - **?handhold {user}**
+* Aliases - hold
+
+`?kiss` <br>
+* Posts a kiss gif in used channel.
+* Usage - **?kiss {user}**
+* Aliases - smooch
+`?blush` <br>
+* Posts a blush gif in used channel.
+
+`?smile` <br>
+* Posts a smiling gif in used channel.
+
+`?angry` <br>
+* Posts a angry gif in used channel.
+
+`?cuddle` <br>
+* Posts a cuddling gif in used channel.
+* Usage - **?cuddle {user}**
+
+`?pat` <br>
+* Posts a pat gif in used channel.
+* Usage - **?pat {user}.**
+
+`?gif` <br>
+* posts a gif related to your search query.
+* Usage - **?gif {your query}.
+
 

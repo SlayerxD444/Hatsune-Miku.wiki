@@ -85,7 +85,7 @@
 
 `?gif` <br>
 * posts a gif related to your search query.
-* Usage - **?gif {your query}.
+* Usage - **?gif {your query}.**
 
 
 __Tips__

@@ -55,6 +55,17 @@
 * Usage - **avatar (user)** if not provided any arguments it will return command users Avatar.
 * Aliases - avatar
 
+`?enlarge` <br>
+* This command will post a image of given custom emoji.
+* Usage - **?enlarge {custom Emoji}**
+
+`?editsnipe` <br>
+* This commands gets the recently edited message of the current channel.
+* Permissions Required user[MANAGE MESSAGES]
+
+`?nuke`
+* This commands deletes the channel where it's used and create a clone channel.
+* Permission Required user [MANAGE SERVER, ADMINISTRATOR]
 
 
 

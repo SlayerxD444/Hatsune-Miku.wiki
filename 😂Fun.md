@@ -4,7 +4,7 @@
 
 `?simp` <br>
 * It will add a simp stamp to Mentioned users avatar.
-* Usage - **?simp {user ID/Name/Mention}**
+* Usage - **?simp {user}**
 
 `?opinion` <br>
 * It will create a funny opinion image with your provided text.
@@ -12,7 +12,7 @@
 
 `?gun` <br> 
 *It will add a Gun overlay into users avatar who is mentioned if no args given it'll add overlay to your avatar.
-* Usage - **?gun (user ID/Name/Mention)**
+* Usage - **?gun (user)**
 
 `?truthordare` <br>
 * Simple truth or dare game
@@ -27,7 +27,7 @@
 
 `?rip` <br>
 * This will post rip image of the user mentioned.
-* Usage - **?rip {user ID/NameTag/Mention}** user Field is required here.
+* Usage - **?rip {user}**
 * Aliases - restinpeace, died
 
 `?cry` <br>
@@ -35,7 +35,7 @@
 
 `?hug` <br>
 * This will post a hug gif on that channel where the command is used.
-* Usage - **?hug {user ID/NameTag/Mention}** user Field is required here.
+* Usage - **?hug {user}** 
 * Aliases - squeeze
 
 `?dance` <br>
@@ -43,7 +43,8 @@
 
 `?punch` <br>
 * This will post a punch gif on that channel where the command is used.
-* Usage - **?cuddle {user ID/NameTag/Mention}** user Field is required here.
+
+* Usage - **?punch {user}** 
 
 `?8ball` <br>
 * Ask a yes or no question it'll answer with 100% honesty.
@@ -55,11 +56,6 @@
 * ships a user and shows compatibility and creates a beautiful image.
 * Usage - **?ship {user}*
 
-`?hug` <br>
-* Posts a hug gif in used channel.
-* Usage - **?hug {user}
-* Aliases - squeeze
-
 `?handhold` <br>
 * Posts a handholding gif in used channel.
 * Usage - **?handhold {user}**
@@ -69,6 +65,7 @@
 * Posts a kiss gif in used channel.
 * Usage - **?kiss {user}**
 * Aliases - smooch
+
 `?blush` <br>
 * Posts a blush gif in used channel.
 
@@ -91,3 +88,6 @@
 * Usage - **?gif {your query}.
 
 
+__Tips__
+() ==> Optional.
+{} ==> Required.

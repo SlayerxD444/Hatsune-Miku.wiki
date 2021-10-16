@@ -55,5 +55,10 @@
 * This Command will set bot to stay 24/7 in voice channel.
 * Aliases - 247, stay
 
+`?volume` <br> 
+* This command is to adjust volume of player.
+* Aliases - v
 
+`?shuffle` <br>
+* This command will shuffle song queue.
 

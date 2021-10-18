@@ -20,7 +20,8 @@ If you are having trouble inviting Hatsune Miku, make sure you are correctly log
 * It shows the bot's Uptime 
 
 ``?ping`` <br>
-* It shows bot's ping
+* It shows bot's ping.
+
 
 ``?bug`` <br>
 * This command is to report bugs found in bot <br>

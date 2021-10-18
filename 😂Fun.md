@@ -15,7 +15,7 @@
 * Usage - **?gun (user)**
 
 `?truthordare` <br>
-* Simple truth or dare game
+* Simple truth or dare game.
 * Aliases - tod
 
 

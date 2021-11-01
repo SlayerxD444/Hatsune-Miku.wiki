@@ -1,6 +1,3 @@
-`?akinator` <br>
-* This is a Simple akinator command.
-* Aliases - aki
 
 `?simp` <br>
 * It will add a simp stamp to Mentioned users avatar.

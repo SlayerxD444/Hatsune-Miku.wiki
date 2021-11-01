@@ -22,6 +22,9 @@
 `?meme` <br>
 * This will post a meme on that channel where the command is used.
 
+`?soi` <br>
+* This will post a shot on iphone video meme in the channel where it's used
+
 `?waifu` <br>
 * This will post a Random Waifu Image on that channel where the command is used.
 

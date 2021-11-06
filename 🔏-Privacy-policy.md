@@ -1,6 +1,3 @@
-
-***
-
 <p>
     <a href="https://dsc.gg/hatsunemiku"><img src="https://media.discordapp.net/attachments/878527908220633098/906372808416854086/Adobe_Post_20211106_0807160.7402615964198598.png" alt="Hatsune Miku" /></a>
   </p>

@@ -1,4 +1,6 @@
 
+***
+
 <p>
     <a href="https://dsc.gg/hatsunemiku"><img src="https://media.discordapp.net/attachments/878527908220633098/906372808416854086/Adobe_Post_20211106_0807160.7402615964198598.png" alt="Hatsune Miku" /></a>
   </p>
@@ -18,5 +20,4 @@ We store message content which messages are deleted and for each channel and it'
 </br>
 ### Data removal 
 User's can remove their all guild data by **kicking** bot from their guild so every data stored related to guild is erased so the users has a easy way of removal of their data.
-
 

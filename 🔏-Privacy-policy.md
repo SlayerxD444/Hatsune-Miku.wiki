@@ -1,11 +1,3 @@
-## Hatsune Miku: Multi-Purpose Bot
-
-Hatsune Miku is a bot designed to keep your server safe and your Server organized. 
-It Has Music, Fun and Utility commands for your Server.
-Miku is designed to be fast and easy to use.
-
-## Features
-Hatsune Miku has High Quality Music and 24/7 On Voice Channel Option. And it also has Several Roleplay commands in Fun Category and Some useful Commands in Utility Category.
 
 <p>
     <a href="https://dsc.gg/hatsunemiku"><img src="https://media.discordapp.net/attachments/878527908220633098/906372808416854086/Adobe_Post_20211106_0807160.7402615964198598.png" alt="Hatsune Miku" /></a>
@@ -28,7 +20,3 @@ We store message content which messages are deleted and for each channel and it'
 User's can remove their all guild data by **kicking** bot from their guild so every data stored related to guild is erased so the users has a easy way of removal of their data.
 
 
-## About Developer
-It's me I'm Slayer🍷#0798(505942662365577216), and I've been moderating Discord servers from 1year. That's all i hate talking about myself.
-
-Peace ✌️ Thank you!

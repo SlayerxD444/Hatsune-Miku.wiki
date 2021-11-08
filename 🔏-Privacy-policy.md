@@ -9,11 +9,11 @@ We never stored any data in any other third party database we use our own databa
 We store some guild data when the user requests to some command which requires storing guild data.
 </br>
 ### User Data
-We do not store any data apart from the Commands Database, and we do not ask access to users personal data.
+We do not store any data apart from the commands Database, and we do not ask access to users personal data.
 We Follow all Discord's Terms of Service and Community Guidelines.
 </br>
 ### Message content 
-We never stored any message content in our database we just use message content in logs and that feature never stored data to database that feature directly send logs to that server channel if the feature is enabledm. So we never stored any of the message content in our database or in any other platforms outside.
+We never stored any message content in our database we just use message content in logs and that feature never stored data to database that feature directly send logs to that server channel if the feature is enabled. So we never stored any of the message content in our database or in any other platforms outside.
 </br>
 ### Data removal 
 User's can remove their all guild data by **kicking** bot from their guild so every data stored related to guild is erased so the users has a easy way of removal of their data.
